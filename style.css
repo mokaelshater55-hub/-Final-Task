@@ -1,0 +1,219 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #2c3e50;
+    line-height: 1.8;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.main-header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.main-header h1 {
+    font-size: 2.1rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #dbeafe;
+    margin-bottom: 20px;
+}
+
+.student-info {
+    background-color: rgba(255, 255, 255, 0.12);
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.92;
+}
+
+.primary-btn {
+    background-color: #10b981;
+    color: #ffffff;
+}
+
+.secondary-btn {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+.welcome-text {
+    margin-top: 18px;
+    font-size: 1.15rem;
+    font-weight: bold;
+    color: #fde047;
+    min-height: 28px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: #1e3a8a;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px;
+}
+
+.card h3 {
+    color: #0f172a;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+.image-box {
+    text-align: center;
+    margin: 22px 0;
+}
+
+.image-box img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+}
+
+.caption {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-top: 8px;
+    text-align: center !important;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: right;
+    border: 1px solid #cbd5e1;
+}
+
+th {
+    background-color: #eff6ff;
+    color: #1e3a8a;
+}
+
+.references-list {
+    padding-right: 22px;
+}
+
+.references-list li {
+    margin-bottom: 10px;
+}
+
+.references-list a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.references-list a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: #e2e8f0;
+    color: #475569;
+    font-size: 0.95rem;
+}
+
+/* الوضع الليلي عند الضغط على زر تغيير الخلفية */
+body.dark-mode {
+    background-color: #0f172a;
+    color: #f1f5f9;
+}
+
+body.dark-mode .card {
+    background-color: #1e293b;
+    color: #e2e8f0;
+}
+
+body.dark-mode .card h2 {
+    color: #38bdf8;
+    border-bottom-color: #334155;
+}
+
+body.dark-mode .card h3 {
+    color: #f8fafc;
+}
+
+body.dark-mode th {
+    background-color: #334155;
+    color: #38bdf8;
+    border-color: #475569;
+}
+
+body.dark-mode td {
+    border-color: #475569;
+}
+
+body.dark-mode .references-list a {
+    color: #60a5fa;
+}
+
+body.dark-mode footer {
+    background-color: #1e293b;
+    color: #94a3b8;
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لغة جافا سكريبت والتفاعل - ملك إكرامي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>لغة جافا سكريبت (JavaScript) والتفاعل</h1>
+        <p class="subtitle">كيف تحول صفحات الويب من مجرد نصوص ثابتة إلى منصات حية؟</p>
+        
+        <div class="student-info">
+            <p><strong>إعداد الطالبة:</strong> ملك إكرامي عبدالوهاب عبدالله الشاطر</p>
+            <p><strong>الرقم الجامعي:</strong> 2502685 | <strong>السكشن:</strong> 145</p>
+            <p><strong>المقرر:</strong> تطبيقات الإنترنت والمنصات الإلكترونية</p>
+        </div>
+
+        <div class="controls">
+            <button id="welcomeBtn" class="btn primary-btn">اضغط للترحيب</button>
+            <button id="themeBtn" class="btn secondary-btn">تغيير لون الخلفية</button>
+            <button id="toggleBtn" class="btn secondary-btn">إخفاء / إظهار المقدمة</button>
+        </div>
+
+        <p id="welcomeMessage" class="welcome-text"></p>
+    </header>
+
+    <main class="container">
+        
+        <section id="introSection" class="card">
+            <h2>1. المقدمة</h2>
+            <p>
+                تُعد شبكة الويب الحديثة بيئة تفاعلية متكاملة لا تقتصر على عرض النصوص والصور الثابتة فحسب، بل تمتد لتشمل التطبيقات السحابية، المتاجر الإلكترونية، ومنصات التعليم. تقف لغة <strong>جافا سكريبت (JavaScript)</strong> في قلب هذا التطور بوصفها لغة البرمجة الأساسية المسؤولة عن إضافة الحيوية والتفاعل لصفحات الويب داخل المتصفح.
+            </p>
+            <p>
+                تكمن أهمية هذه اللغة في قدرتها على <strong>الاستجابة الفورية</strong> لأفعال المستخدم—مثل النقر على الأزرار أو إدخال البيانات—دون الحاجة إلى إعادة تحميل الصفحة بالكامل، مما يوفر تجربة استخدام سريعة وسلسة.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>2. عرض الموضوع</h2>
+            
+            <h3>أولاً: دور JavaScript في منظومة تطوير الويب</h3>
+            <p>
+                تتكامل ثلاث تقنيات رئيسية لبناء أي صفحة ويب حديثة، حيث تمثل <strong>HTML</strong> الهيكل الأساسي للمحتوى، وتُضفي <strong>CSS</strong> المظهر الجمالي والألوان، بينما تمنح <strong>JavaScript</strong> الصفحة القدرة على الحركة والتفاعل الذكي مع الزائر.
+            </p>
+
+            <div class="image-box">
+                <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='180' viewBox='0 0 600 180'><rect width='600' height='180' rx='12' fill='%23eff6ff'/><rect x='30' y='45' width='150' height='90' rx='10' fill='%23e34f26'/><text x='105' y='98' font-family='Arial' font-size='22' font-weight='bold' fill='white' text-anchor='middle'>HTML</text><rect x='225' y='45' width='150' height='90' rx='10' fill='%231572b6'/><text x='300' y='98' font-family='Arial' font-size='22' font-weight='bold' fill='white' text-anchor='middle'>CSS</text><rect x='420' y='45' width='150' height='90' rx='10' fill='%23f7df1e'/><text x='495' y='98' font-family='Arial' font-size='22' font-weight='bold' fill='%231e293b' text-anchor='middle'>JavaScript</text></svg>" alt="تكامل تقنيات الويب الأساسية HTML و CSS و JavaScript">
+                <p class="caption">شكل توضيحي: تكامل لغات الويب الأساسية لبناء صفحات تفاعلية</p>
+            </div>
+
+            <h3>ثانياً: مقارنة بين صفحات الويب الثابتة والتفاعلية</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>وجه المقارنة</th>
+                        <th>الصفحات الثابتة (Static)</th>
+                        <th>الصفحات التفاعلية (Interactive)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>التقنيات المستخدمة</strong></td>
+                        <td>HTML و CSS فقط</td>
+                        <td>HTML و CSS مع JavaScript</td>
+                    </tr>
+                    <tr>
+                        <td><strong>الاستجابة للمستخدم</strong></td>
+                        <td>تعرض نفس المحتوى للجميع دون تغيير</td>
+                        <td>تتفاعل فوراً مع النقرات وإدخال البيانات</td>
+                    </tr>
+                    <tr>
+                        <td><strong>تحديث المحتوى</strong></td>
+                        <td>يتطلب إعادة تحميل الصفحة بالكامل</td>
+                        <td>يتم تحديث العناصر لحظياً في نفس الصفحة</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>3. المراجع والمصادر</h2>
+            <ul class="references-list">
+                <li>
+                    <a href="https://developer.mozilla.org/ar/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer">
+                        وثائق مطوري موزيلا (MDN Web Docs) - دليل تعلم لغة JavaScript
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.w3schools.com/js/" target="_blank" rel="noopener noreferrer">
+                        منصة W3Schools - دروس وتطبيقات عملية في أساسيات JavaScript
+                    </a>
+                </li>
+                <li>
+                    <a href="https://eloquentjavascript.net/" target="_blank" rel="noopener noreferrer">
+                        كتاب Eloquent JavaScript - مقدمة شاملة في برمجة الويب الحديثة
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>التكليف النهائي (Final Task) - الطالبة: ملك إكرامي عبدالوهاب عبدالله الشاطر (2502685)</p>
+    </footer>
+
+    <script>
+        const welcomeBtn = document.getElementById('welcomeBtn');
+        const welcomeMessage = document.getElementById('welcomeMessage');
+
+        welcomeBtn.addEventListener('click', function() {
+            welcomeMessage.textContent = "أهلاً بك يا زائرنا العزيز في صفحتي البحثية! نتمنى لك قراءة ممتعة ومفيدة.";
+        });
+
+        const themeBtn = document.getElementById('themeBtn');
+        themeBtn.addEventListener('click', function() {
+            document.body.classList.toggle('dark-mode');
+        });
+
+        const toggleBtn = document.getElementById('toggleBtn');
+        const introSection = document.getElementById('introSection');
+
+        toggleBtn.addEventListener('click', function() {
+            if (introSection.style.display === 'none') {
+                introSection.style.display = 'block';
+            } else {
+                introSection.style.display = 'none';
+            }
+        });
+    </script>
+
+</body>
+</html>
